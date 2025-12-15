@@ -1,0 +1,9 @@
+langchain
+langchain_community
+langchain_core
+langchain_classic
+langchain_groq
+pypdf
+streamlit
+python-dotenv
+faiss-cpu

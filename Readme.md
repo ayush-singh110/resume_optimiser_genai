@@ -237,12 +237,5 @@ streamlit run app.py
 
 ---
 
-## 👨‍💻 Author
 
-**Ayush Singh**
-
-- LinkedIn: *(Add your LinkedIn profile)*
-- GitHub: *(Add your GitHub profile)*
-
----
 
